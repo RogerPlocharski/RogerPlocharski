@@ -1,6 +1,6 @@
 # Roger Rosa
 
-**Network & Cybersecurity Technician · IT Support · NIS2 Compliance**
+**Network & Cybersecurity Technician · IT Support · NIS2 Compliance**<br>
 Setúbal, Portugal
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-rogerplocharski-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rogerplocharski)
@@ -42,13 +42,13 @@ When a task repeats, I automate it. Most of the projects below started as tools 
 
 ## Skills
 
-**Support & Helpdesk:** 1st/2nd line, incident management, ITIL, GLPI, Windows
-**Identity:** Active Directory, Microsoft 365, Group Policy
-**Governance & Compliance:** NIS2, QNRCS, Digital Maturity Seal, asset inventory, security policies
-**Networking:** TCP/IP, DNS, VLANs, firewalls and VPN, UniFi, structured cabling
-**Cloud & Linux:** Azure VMs, Docker, Ubuntu, SSH, Windows Server
-**Backup & Storage:** Azure and Wasabi backups, QNAP NAS
-**Defensive Security:** Wazuh, hardening, log analysis, incident detection and response
+**Support & Helpdesk:** 1st/2nd line, incident management, ITIL, GLPI, Windows<br>
+**Identity:** Active Directory, Microsoft 365, Group Policy<br>
+**Governance & Compliance:** NIS2, QNRCS, Digital Maturity Seal, asset inventory, security policies<br>
+**Networking:** TCP/IP, DNS, VLANs, firewalls and VPN, UniFi, structured cabling<br>
+**Cloud & Linux:** Azure VMs, Docker, Ubuntu, SSH, Windows Server<br>
+**Backup & Storage:** Azure and Wasabi backups, QNAP NAS<br>
+**Defensive Security:** Wazuh, hardening, log analysis, incident detection and response<br>
 **Automation:** Python, PowerShell, web apps for everyday IT work
 
 ![Windows](https://img.shields.io/badge/Windows_Server-0078D6?logo=windows&logoColor=white)
